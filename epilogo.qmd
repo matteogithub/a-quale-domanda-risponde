@@ -4,7 +4,7 @@ Rileggendo le riflessioni raccolte in queste pagine, mi accorgo che molte nascon
 
 È una domanda che potrebbe sembrare un modo per complicare inutilmente le cose. Se un algoritmo funziona, perché non limitarsi a prenderne atto? Se uno studio trova una differenza statisticamente significativa, perché non considerarla una scoperta? Se una macchina produce una risposta convincente, perché non usarla?
 
-La ragione è che tra un risultato e la sua interpretazione c'è sempre un passaggio da ricostruire. Bisogna capire come è stata formulata la domanda, che cosa è stato misurato, quali ipotesi abbiamo accettato e in quali condizioni il risultato potrebbe smettere di valere. Senza questa ricostruzione non sappiamo davvero a quale domanda risponde un risultato.
+La ragione è che tra un risultato e la sua interpretazione c'è sempre un passaggio importante da ricostruire. Bisogna capire come è stata formulata la domanda, che cosa è stato misurato, quali ipotesi abbiamo accettato e in quali condizioni il risultato potrebbe smettere di valere. Senza questa ricostruzione non sappiamo davvero a quale domanda risponde un risultato.
 
 Non è chiaramente l'IA ad aver fatto emergere questa difficoltà. La ricerca scientifica conosce da molto tempo i rischi delle interpretazioni eccessive, delle misure inadeguate e delle spiegazioni costruite dopo aver osservato i dati. L'IA, probabilmente, rende ancora più visibile una tendenza già presente: produrre risultati è spesso più facile che valutarli con la necessaria attenzione.
 
