@@ -5,8 +5,8 @@ Matteo Fraschini · Prima edizione, novembre 2026
 
 Breve saggio distribuito gratuitamente, in versione HTML e PDF.
 
-- **Leggi online:** https://matteofraschini.github.io/a-quale-domanda-risponde/
-- **Scarica il PDF:** https://matteofraschini.github.io/a-quale-domanda-risponde/A_quale_domanda_risponde.pdf
+- **Leggi online:** https://matteogithub.github.io/a-quale-domanda-risponde/
+- **Scarica il PDF:** https://matteogithub.github.io/a-quale-domanda-risponde/A_quale_domanda_risponde.pdf
 
 © 2026 Matteo Fraschini. Tutti i diritti riservati.
 

@@ -16,8 +16,8 @@ book:
   cover-image-alt: "Copertina del libro «A quale domanda risponde» di Matteo Fraschini"
   output-file: "A_quale_domanda_risponde"
   downloads: [pdf]
-  site-url: https://matteofraschini.github.io/a-quale-domanda-risponde/
-  repo-url: https://github.com/matteofraschini/a-quale-domanda-risponde
+  site-url: https://matteogithub.github.io/a-quale-domanda-risponde/
+  repo-url: https://github.com/matteogithub/a-quale-domanda-risponde
   page-footer:
     center: "© 2026 Matteo Fraschini · Pubblicazione indipendente, distribuita gratuitamente · Tutti i diritti riservati"
   chapters:
