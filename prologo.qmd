@@ -1,0 +1,35 @@
+# Prologo — Il modello aveva ragione {.unnumbered}
+
+Qualche tempo fa mi sono imbattuto in un interessante articolo pubblicato su LinkedIn da Sofia Tretiak[^1], una ricercatrice che si occupa di *machine learning*. Raccontava di aver sviluppato un modello di IA capace di riconoscere le emozioni delle persone analizzando i loro segnali cerebrali.
+
+L'esperimento era abbastanza semplice. Alcuni partecipanti guardavano dei brevi video pensati per suscitare emozioni differenti, mentre veniva registrata la loro attività cerebrale attraverso l'elettroencefalografia (EEG). Come detto, i video erano associati a specifiche categorie emotive (come paura, gioia o rabbia) e il compito del modello era riconoscere, a partire dai segnali registrati, l'emozione corrispondente. I risultati iniziali erano eccellenti.
+
+Lavoro da anni nell'ambito dell'analisi dei segnali cerebrali e conosco bene quanto sia difficile estrarre informazioni significative da questo tipo di dati. L'attività elettrica che registriamo contiene una quantità enorme di informazioni, ma anche rumore e numerose altre componenti la cui origine non è sempre facile da distinguere.
+
+Per questo motivo, risultati come quelli raccontati dalla ricercatrice sono particolarmente interessanti. L'idea di poter riconoscere le emozioni attraverso l'attività cerebrale è affascinante, soprattutto considerando quanto sia complesso definire e misurare qualcosa di apparentemente familiare come un'emozione.
+
+Durante lo sviluppo del modello, la ricercatrice aveva separato correttamente i partecipanti usati per l'addestramento dell'algoritmo da quelli impiegati per la valutazione, una procedura necessaria per verificare che il sistema funzionasse anche su persone mai incontrate prima. Tutti i partecipanti, però, avevano guardato gli stessi video.
+
+Il sistema veniva quindi valutato su persone nuove, ma con stimoli che aveva già incontrato durante l'addestramento. Poteva pertanto aver imparato a riconoscere le risposte cerebrali associate ai singoli video, senza aver imparato a distinguere le emozioni indipendentemente dagli stimoli che le provocavano.
+
+Per verificare questa possibilità, la ricercatrice ripeté la valutazione separando anche i video. Quelli usati per la fase di addestramento non comparivano più nella fase di valutazione e a quel punto le prestazioni del modello crollarono.
+
+In questa vicenda colpisce soprattutto il fatto che il modello non avesse di fatto commesso alcun errore. Le metriche potevano essere corrette e i risultati iniziali erano reali ma in riferimento alle condizioni sperimentali adottate. Il sistema in sostanza era riuscito ad associare certi segnali cerebrali alle categorie richieste.
+
+Il risultato però era stato letto come la risposta a una domanda diversa da quella che l'esperimento permetteva di valutare. Ci si chiedeva se fosse possibile riconoscere le emozioni dall'attività cerebrale ma l'esperimento aveva consentito di verificare soltanto la capacità del sistema di classificare le risposte cerebrali a un insieme di video già conosciuti. Cosa ben diversa.
+
+Questa distinzione tocca una questione sulla quale mi capita spesso di riflettere. Utilizziamo strumenti matematici e statistici sempre più sofisticati per analizzare fenomeni biologici estremamente complessi. Produciamo modelli, grafici, indici e misure che possono descrivere con grande precisione determinate caratteristiche dei dati.
+
+Ma quanto di ciò che osserviamo appartiene realmente al fenomeno che vogliamo studiare? E quanto dipende, invece, dagli strumenti che abbiamo scelto per misurarlo e rappresentarlo?
+
+Quando costruiamo un modello matematico, eseguiamo un esperimento o analizziamo dei dati, otteniamo risultati che dipendono dalle domande che abbiamo formulato, dalle misure che abbiamo scelto e dalle condizioni nelle quali abbiamo lavorato. Il passaggio dai risultati alle conclusioni, però, è spesso molto meno prudente di quanto dovrebbe.
+
+Un algoritmo riconosce correttamente le etichette assegnate a determinate immagini e concludiamo che abbia imparato a riconoscere una malattia. Uno studio scientifico individua una correlazione significativa e il suo risultato viene raccontato come la conferma di una teoria. Un sistema di IA supera le prestazioni di alcuni medici in un singolo esperimento e iniziamo a discutere di quando li sostituirà.
+
+In ciascuno di questi casi rischiamo di compiere lo stesso salto, cioè quello di confondere ciò che abbiamo misurato con ciò che pensiamo di aver compreso.
+
+La diffusione dell'IA ha reso la questione ancora più evidente. Abbiamo strumenti capaci di produrre testi convincenti, scrivere programmi, analizzare immagini, formulare previsioni e risolvere problemi che fino a poco tempo fa sembravano fuori dalla portata delle macchine. Tutte queste sono ovviamente capacità da non sottovalutare, ma la facilità con cui otteniamo una risposta rischia di farci dimenticare quanto sia difficile stabilire se quella risposta sia corretta, che cosa significhi veramente e fino a che punto possiamo fidarci.
+
+In queste pagine provo a distinguere ciò che sappiamo da ciò che crediamo di sapere, e ciò che i nostri strumenti misurano da ciò che vorremmo misurassero.
+
+[^1]: Sofia Tretiak, «How I beat the state of the art and then found out it meant nothing», post su LinkedIn, 2026, <https://www.linkedin.com/posts/sofia-tretiak_eeg-neurotech-machinelearning-share-7521148038502002689-AqOf/>.

@@ -1,0 +1,16 @@
+% Copertina in apertura e retro di copertina in chiusura
+\usepackage{pdfpages}
+\AtBeginDocument{\includepdf[pages=1]{cover/cover.pdf}}
+\AtEndDocument{\clearpage\includepdf[pages=2]{cover/cover.pdf}}
+
+% Titoli in tondo (serif), come nel manoscritto
+\addtokomafont{disposition}{\rmfamily\mdseries}
+\addtokomafont{chapter}{\Large}
+\addtokomafont{chapterprefix}{\normalsize\scshape}
+\renewcommand*{\chapterformat}{\MakeUppercase{\chaptername}~\thechapter\autodot}
+
+% Paragrafi con rientro, primo paragrafo senza rientro
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.2em}
+\usepackage{microtype}
+\frenchspacing

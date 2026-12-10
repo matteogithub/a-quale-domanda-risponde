@@ -1,0 +1,41 @@
+# Quando i numeri raccontano solo metà della storia
+
+Quando leggiamo che domani c'è il 5% di probabilità di pioggia che cosa significa davvero quel numero? Se domani non piove, la previsione era corretta? E se invece piove? Il punto è che un singolo episodio non basta per stabilirlo.
+
+Dire che esiste il 5% di probabilità di pioggia significa che, tra molte occasioni nelle quali viene formulata una previsione del 5%, ci aspettiamo di osservare pioggia cinque volte su cento. Per valutare una previsione probabilistica non possiamo limitarci a vedere che cosa è successo una sola volta.
+
+Questo rapporto tra probabilità previste e frequenze osservate ha un nome specifico: calibrazione. Una previsione è ben calibrata quando, ripetuta in molte situazioni, assegna probabilità che corrispondono approssimativamente a ciò che poi accade. È una proprietà meno appariscente di una percentuale di accuratezza, ma diventa fondamentale quando quelle probabilità orientano una decisione. Non a caso una delle misure oggi usate per valutare i modelli clinici, lo score di Brier, fu proposta nel 1950 proprio per verificare le previsioni del tempo espresse in termini di probabilità[^5].
+
+Torniamo alla medicina. Un sistema di IA analizza alcuni dati clinici e comunica che una persona ha l'80% di probabilità di avere una determinata patologia. Quel numero sembra molto preciso, e, proprio per questo, può avere un peso enorme nella scelta di un esame, di un trattamento o di un percorso di cura.
+
+Ma che cosa autorizza a fidarsi di quell'80%? Se esaminassimo molte persone alle quali il sistema ha assegnato una probabilità vicina all'80%, troveremmo davvero la patologia in circa otto casi su dieci? La domanda non riguarda il destino del singolo paziente, che non conosciamo in anticipo, riguarda piuttosto l'affidabilità del numero che abbiamo deciso di utilizzare per prendere una decisione.
+
+Qui emerge una distinzione che, a mio parere, riceve ancora poca attenzione.
+
+Un modello può comportarsi molto bene nel distinguere le persone che presentano una patologia da quelle che non la presentano, senza essere altrettanto bravo a stimarne la probabilità. In termini tecnici, può avere una buona capacità di discriminazione ed essere, allo stesso tempo, mal calibrato.
+
+La discriminazione riguarda soprattutto l'ordine. Il modello assegna un rischio più alto ai pazienti che hanno la malattia rispetto a quelli che non l'hanno? La calibrazione pone invece un'altra domanda: le probabilità che restituisce sono affidabili?
+
+Partiamo da un semplice esempio. Immaginiamo un sistema che assegni a due pazienti un rischio rispettivamente dell'80% e del 30%. Ora dividiamo per cento le probabilità prodotte dal sistema e quelle dei due pazienti diventano 0,8% e 0,3%. Il secondo paziente continua ad avere un rischio stimato inferiore al primo, infatti l'ordine non cambia, ma il significato clinico delle percentuali è stato completamente stravolto.
+
+Una delle metriche più usate per valutare i classificatori, l'AUROC, resterebbe identica, perché misura quanto bene il modello ordina i casi e non se le percentuali corrispondano alle frequenze reali.
+
+Un caso discusso da Van Calster e colleghi su The Lancet Digital Health nel 2025 rende questo problema molto concreto[^6]. Gli autori esaminano un modello utilizzato per stimare il rischio che una massa ovarica sia maligna. Il sistema mostra un'ottima capacità di distinguere le masse benigne da quelle maligne (con un'AUROC di 0,91), ma, quando viene valutato su dati esterni, le probabilità risultano sistematicamente troppo basse rispetto ai casi di tumore maligno effettivamente osservati. Su 894 donne, i tumori maligni sono il 23% in più di quelli attesi in base al modello.
+
+Il modello continua a mettere in ordine le pazienti in base al rischio, ma le percentuali non raccontano correttamente quanto quel rischio sia elevato. Se da quelle percentuali dipende la decisione di indirizzare una paziente alla chirurgia avanzata, l'errore può avere conseguenze cliniche importanti.
+
+Gli autori mostrano che cosa cambia correggendo le probabilità. Con la soglia del 10%, spesso raccomandata in questi casi, il modello originale lascia sottosoglia 20 tumori maligni su 434; dopo la ricalibrazione 7. Nello stesso tempo, però, le pazienti con una massa benigna indirizzate alla chirurgia avanzata passano da 164 a 269, cioè 105 in più. Per scegliere tra i due scenari bisogna chiaramente valutare le conseguenze cliniche delle diverse decisioni.
+
+Un altro limite dei numeri riassuntivi che mi colpisce ogni volta che leggo uno studio su un nuovo sistema di IA riguarda il fatto che quasi sempre la prestazione viene condensata in un unico valore: 90%, 95%, qualche volta anche di più.
+
+Immaginiamo un algoritmo che risolva correttamente quasi tutti i casi facili e commetta molti errori nei casi difficili. Se i casi facili sono la grande maggioranza del campione, il risultato complessivo potrà apparire eccellente, ma i casi difficili sono generalmente proprio quelli per i quali un medico avrebbe più bisogno di aiuto[^7].
+
+Lo stesso valore medio può nascondere prestazioni diverse tra ospedali, gruppi di pazienti o condizioni di acquisizione dei dati. Una prestazione elevata in un esperimento costruito per la ricerca non dice automaticamente che il sistema avrà lo stesso comportamento nell'ambulatorio in cui dovrebbe essere utilizzato. Per scoprirlo, non basta ripetere la valutazione, bisogna chiedersi invece dove, su chi e per quale decisione stiamo valutando il modello.
+
+Quando un articolo dichiara che un sistema raggiunge prestazioni molto elevate, conviene chiedersi che cosa misura veramente quel numero, quali casi sono rimasti fuori dal calcolo, quanto sono affidabili le probabilità e che cosa succede se lo usiamo per prendere delle decisioni.
+
+[^5]: G. W. Brier, «Verification of forecasts expressed in terms of probability», *Monthly Weather Review*, 78, 1, 1950, pp. 1--3, <https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2>.
+
+[^6]: B. Van Calster et al., per il Topic Group 6 della STRATOS initiative, «Evaluation of performance measures in predictive artificial intelligence models to support medical decisions: overview and guidance», *The Lancet Digital Health*, 7, 12, 2025, art. 100916, <https://doi.org/10.1016/j.landig.2025.100916>.
+
+[^7]: Vedi W. W. B. Goh et al., «Ten quick tips for ensuring machine learning model validity», *PLOS Computational Biology*, 20, 9, 2024, e1012402, <https://doi.org/10.1371/journal.pcbi.1012402>.

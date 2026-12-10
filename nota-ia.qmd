@@ -1,0 +1,7 @@
+# Nota sull'utilizzo dell'intelligenza artificiale {.unnumbered}
+
+Questo libro nasce da riflessioni che ho originariamente sviluppato e pubblicato sul mio Substack.
+
+Per trasformare questi scritti in un testo organico ho utilizzato ChatGPT (OpenAI) come strumento di supporto nell'organizzazione del materiale e nell'elaborazione delle prime bozze. Ho poi usato Claude (Anthropic) per una revisione critica del manoscritto e del suo rapporto con i post di Substack, per la ricerca e la verifica di riferimenti bibliografici e per alcuni interventi sul testo, tra cui le note e l'attribuzione delle idee riprese da altri autori.
+
+Le idee, le posizioni espresse e l'impostazione critica derivano dai miei scritti originali. La responsabilità del contenuto finale è mia.

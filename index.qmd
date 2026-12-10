@@ -1,0 +1,17 @@
+# Prefazione {.unnumbered}
+
+Questo breve libro nasce da una serie di riflessioni maturate nel corso della mia attività di ricerca e di insegnamento universitario.
+
+Lavorare all'università significa avere il privilegio di dedicare una parte importante del proprio tempo a studiare, interrogarsi e confrontarsi con colleghi e studenti. Significa anche osservare da vicino alcune contraddizioni del mondo accademico come la crescente pressione a produrre risultati e la difficoltà di distinguere talvolta ciò che è stato effettivamente dimostrato da ciò che viene semplicemente suggerito dai dati. Con questo libro mi piacerebbe riuscire a dare un contributo per colmare la distanza che spesso separa la ricerca scientifica e i suoi risultati dai problemi del mondo reale.
+
+Negli ultimi anni, la diffusione dell'intelligenza artificiale (IA) ha reso queste questioni paradossalmente ancora più evidenti. Come ricercatore, mi trovo spesso a riflettere sull'affidabilità delle tecnologie che utilizziamo e sul significato dei risultati che producono. Come docente, invece, mi interrogo su come questi nuovi strumenti stiano cambiando il modo in cui gli studenti costruiscono le loro competenze.
+
+Da queste considerazioni sono nati alcuni brevi interventi che ho pubblicato su Substack nel tentativo di mettere per iscritto osservazioni e domande che emergevano dal mio lavoro.
+
+Rileggendoli, mi sono reso conto che molte di queste riflessioni ruotavano attorno alla stessa questione: la distanza che può esistere tra un risultato e la reale comprensione del suo significato.
+
+Ho deciso quindi di raccoglierle e riorganizzarle in questo breve saggio che vuole essere una raccolta di riflessioni personali, senza la pretesa di essere un manuale di intelligenza artificiale o un trattato di filosofia della scienza, né tantomeno di offrire risposte.
+
+Non vorrei che queste pagine fossero lette come un invito a diffidare della scienza e delle nuove tecnologie. Al contrario, credo che discuterne apertamente i limiti sia uno dei modi migliori per riconoscerne il valore.
+
+Senza alcune persone queste pagine sarebbero state diverse. Gavino Faa, con la sua curiosità contagiosa per queste tecnologie, mi ha ispirato più di quanto immagini. Fabio Roli, tra i più importanti esperti di IA, è stato la persona a cui rivolgermi ogni volta che avevo un pensiero o un dubbio da condividere. Luca Didaci, amico e compagno di chiacchierate infinite su tutto quello che riguarda il mio lavoro, tra lezioni e ricerca. A tutti e tre, grazie.

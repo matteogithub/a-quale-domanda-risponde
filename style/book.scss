@@ -1,0 +1,33 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+$font-family-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+$font-family-base: $font-family-serif;
+$headings-font-family: $font-family-serif;
+$font-size-root: 20px;
+$body-color: #222222;
+$link-color: #5a4a3a;
+$line-height-base: 1.6;
+
+/*-- scss:rules --*/
+main p {
+  text-align: justify;
+  hyphens: auto;
+}
+h1.title, .chapter-title {
+  font-weight: 400;
+}
+.quarto-title .subtitle {
+  font-style: italic;
+}
+.footnotes, .aside-footnote, .margin-aside {
+  font-size: 0.85em;
+}
+.quarto-cover-image {
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+.column-margin p, aside p, .aside p, #quarto-margin-sidebar p, .footnote-back, li[id^="fn"] p {
+  text-align: left;
+  hyphens: manual;
+}

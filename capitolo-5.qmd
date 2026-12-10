@@ -1,0 +1,43 @@
+# Un esperimento non è una teoria
+
+«Un nuovo studio dimostra che...». È abbastanza ricorrente leggere notizie che riportano risultati scientifici usando questa formula. Il verbo è quasi sempre lo stesso: dimostrare. È un verbo rassicurante, perché lascia intendere che una questione sia stata definitivamente risolta.
+
+Quando leggo titoli del genere, mi chiedo che cosa abbia osservato lo studio e quanto sia giustificato passare da quell'osservazione alla conclusione annunciata. La domanda riguarda anche il mio lavoro, infatti, chi fa ricerca conosce bene la soddisfazione nel trovare un risultato convincente. Conosce, o dovrebbe conoscere, anche la facilità con cui si può attribuire a quel risultato un significato eccessivo.
+
+Facciamo un altro esempio. In una classe, quaranta studenti vengono divisi in due gruppi. Un gruppo studia con un metodo tradizionale, l'altro con una nuova tecnica. Dopo una settimana, il secondo gruppo ottiene in media un punteggio più alto in un test. Il risultato potrebbe essere reale, ma avrebbe davvero dimostrato che la nuova tecnica rappresenta un metodo migliore per imparare?
+
+In realtà, dipenderebbe da molti fattori. Come sono stati scelti gli studenti? I due gruppi erano comparabili? Che cosa misurava il test? Il vantaggio sarebbe rimasto dopo un mese? Sarebbe comparso anche con altri argomenti o in altre classi? Perfino un esperimento ben progettato risponde a domande precise, in condizioni specifiche. Per estendere il risultato servono argomenti che giustifichino il passaggio dal caso osservato al caso generale e, molto spesso, nuove verifiche.
+
+La distinzione tra osservare qualcosa e formulare una legge generale è antica. Il filosofo David Hume si chiedeva come potessimo giustificare il passaggio da ciò che abbiamo visto finora a ciò che accadrà sempre[^16]. Il fatto che un fenomeno si sia ripetuto molte volte ci dà buone ragioni pratiche per aspettarcelo ancora, ma non ci dà la certezza che si ripeterà (da un punto di vista logico, nulla impedisce che la prossima volta vada diversamente).
+
+Karl Popper ha insistito su un punto complementare: una teoria scientifica deve esporsi alla possibilità di essere smentita. Se qualsiasi risultato può essere interpretato come una conferma, la teoria spiega troppo, e dunque rischia di spiegare ben poco. Un solo esperimento non decide il destino di una teoria, ma le affermazioni devono essere abbastanza precise da poter essere messe alla prova[^17].
+
+Considero fondamentale un'altra questione legata a questi aspetti. Prevedere un risultato è diverso dal costruire una spiegazione dopo averlo visto. Immaginiamo di raccogliere molti dati e scoprire una relazione inattesa. Possiamo certamente proporre un'ipotesi per interpretarla, è così che nascono infatti tante buone idee. Ma se poi presentiamo quella spiegazione come se avessimo previsto il risultato fin dall'inizio, cambiamo il significato dell'esperimento stesso.
+
+Spiegare a posteriori è relativamente facile, soprattutto quando abbiamo molte variabili da confrontare e diversi modi di analizzare gli stessi dati. La prova più interessante arriva dopo, la nostra ipotesi permette di prevedere che cosa succederà in dati nuovi? Oppure continua solo a adattarsi a ciò che conosciamo già?
+
+Esiste un nome di questo comportamento: HARKing, dall'inglese «formulare ipotesi dopo aver conosciuto i risultati»[^18]. Chiaramente è lecito, e talvolta utile, fare nuove ipotesi guardando i dati, il problema è non dichiarare che quelle ipotesi sono nate dopo, facendo apparire come verifica ciò che era in realtà un'esplorazione.
+
+Il sistema scientifico premia soprattutto i risultati sorprendenti, positivi e statisticamente significativi. Al contrario, uno studio che non trova l'effetto atteso tende ad attirare meno attenzione, o a restare addirittura nel cassetto[^19]. Se per pubblicare è più conveniente raccontare una storia convincente, il rischio è che le incertezze, i tentativi falliti e le interpretazioni alternative vengano lasciati fuori dal racconto.
+
+Per questo negli ultimi anni si parla sempre più di preregistrazione, riproducibilità e replicabilità. Sono parole tecniche, ma descrivono idee semplici. Preregistrare significa rendere esplicite in anticipo le ipotesi e le analisi che intendiamo usare. Rendere riproducibile un lavoro significa permettere ad altri di rifare i calcoli sugli stessi dati e verificarne i risultati. Replicarlo significa cercare lo stesso effetto con nuovi dati, in altri contesti, possibilmente con ricercatori indipendenti[^20].
+
+Ovviamente, anche queste non costituiscono garanzie assolute. Una ricerca preregistrata può essere progettata male; un risultato replicato può continuare a essere interpretato in modo scorretto, ma questi strumenti rendono più difficile confondere la scoperta di un risultato con la sua giustificazione e, soprattutto, aiutano a capire quali parti della nostra conoscenza resistono quando cambiano le condizioni.
+
+Possiamo sviluppare un modello che funziona benissimo sui dati disponibili, ma, come abbiamo già discusso, un risultato eccellente sul dataset originale non dice ancora se il modello funzionerà in situazioni che non ha già incontrato.
+
+Per tutti questi motivi, faccio fatica a considerare un singolo articolo come la conclusione di un dibattito. Ovviamente, uno studio può essere condotto benissimo, portare evidenze forti, suggerire una svolta importante, talvolta può persino cambiare rapidamente ciò che riteniamo plausibile. Nonostante questo, una teoria solida si costruisce mettendo insieme risultati indipendenti, chiarendo quando concordano, quando entrano in conflitto e quali spiegazioni alternative restano in piedi.
+
+Una notizia il più delle volte ha bisogno di un evento preciso e di una conclusione forte, la conoscenza scientifica invece cresce molto più lentamente, e cresce anche quando un'ipotesi non regge o quando scopriamo che una conclusione valeva solo in un contesto ristretto.
+
+Forse dovremmo abituarci a formulare le notizie con maggiore precisione, al posto di «uno studio ha dimostrato che», potremmo chiederci «quali evidenze aggiunge questo studio?», «quali ipotesi rende più plausibili?» e «che cosa dobbiamo ancora verificare?».
+
+[^16]: D. Hume, *Ricerca sull'intelletto umano* (ed. or. *An Enquiry Concerning Human Understanding*, 1748), sezione IV, dove compare anche il celebre esempio delle palle da biliardo.
+
+[^17]: K. R. Popper, *Logica della scoperta scientifica*, Einaudi, Torino 1970 (ed. or. *Logik der Forschung*, 1934). Per Popper una teoria che resiste ai tentativi di smentita non è dimostrata, ma «corroborata».
+
+[^18]: Il termine è stato introdotto da N. L. Kerr, «HARKing: Hypothesizing after the results are known», *Personality and Social Psychology Review*, 2, 3, 1998, pp. 196--217, <https://doi.org/10.1207/s15327957pspr0203_4>.
+
+[^19]: Sugli effetti combinati di incentivi, campioni piccoli e flessibilità delle analisi, il lavoro più citato è J. P. A. Ioannidis, «Why most published research findings are false», *PLoS Medicine*, 2, 8, 2005, e124, <https://doi.org/10.1371/journal.pmed.0020124>, che ha suscitato anche obiezioni teoriche e statistiche.
+
+[^20]: I termini non sono usati nello stesso modo in tutte le discipline. Le definizioni adottate qui corrispondono a quelle di National Academies of Sciences, Engineering, and Medicine, *Reproducibility and Replicability in Science*, The National Academies Press, Washington (DC) 2019, <https://doi.org/10.17226/25303>.

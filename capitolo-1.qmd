@@ -1,0 +1,41 @@
+# Che cosa stiamo davvero misurando?
+
+Quando guardo il tracciato di un elettroencefalogramma, vedo una successione di segnali che cambiano nel tempo. Posso descriverne l'ampiezza, studiarne le oscillazioni o confrontare registrazioni ottenute in condizioni diverse e su soggetti differenti. Ho a disposizione strumenti matematici molto sofisticati per farlo, ma gli elettrodi non misurano direttamente un pensiero, un ricordo o un'emozione, registrano variazioni di potenziale elettrico sulla superficie della testa (piuttosto lontano dalle loro sorgenti), dalle quali cerchiamo di ricavare informazioni sull'attività del cervello.
+
+Sembra una distinzione ovvia, ma qui comincia una parte importante del lavoro scientifico, quella di valutare quale relazione esista tra ciò che possiamo osservare e ciò che vorremmo conoscere.
+
+Nella ricerca capita spesso di partire da una domanda molto ampia (possiamo riconoscere un'emozione? prevedere una malattia? descrivere come funziona il cervello?) e di doverla trasformare in qualcosa di misurabile. Nessuno strumento registra direttamente concetti astratti, abbiamo bisogno invece di osservazioni, definizioni operative e indicatori. Quegli indicatori, però, li abbiamo scelti noi, ed è facile dimenticarlo.
+
+Pensiamo ancora una volta a un esperimento sulle emozioni. Per addestrare un algoritmo, dobbiamo fornire degli esempi ai quali associare una risposta considerata corretta. In termini tecnici, un'*etichetta*. Ma cosa significa assegnare a una registrazione cerebrale l'etichetta «rabbia»? La persona ha dichiarato di sentirsi arrabbiata? Un ricercatore ha osservato il suo comportamento? Oppure il segnale è stato registrato mentre guardava un video classificato in precedenza come capace di suscitare rabbia?
+
+Sono tre situazioni molto diverse, anche se nell'analisi tutte e tre compaiono con la stessa etichetta. La parola è identica, ma ciò che indica non lo è. Un'esperienza dichiarata, un comportamento osservato, una reazione attesa a un video, sono cose molto diverse tra loro. Chi legge «rabbia» nei risultati tende invece a pensare alla prima, mentre l'algoritmo potrebbe aver imparato la terza.
+
+Nel caso raccontato nel prologo, e anche per quanto osservato da Moritz Gerster e colleghi nell'analisi del dataset FACED, l'etichetta indicava la categoria assegnata al video e non necessariamente l'emozione provata da chi lo guardava[^2]. Un sistema potrebbe imparare a distinguere molto bene quelle etichette senza aver imparato ciò che noi, leggendo il risultato, immaginiamo che abbia imparato a distinguere.
+
+Questa osservazione non rende questo genere di esperimenti inutili, vuole invece sottolineare quanto sia importante descrivere con precisione cosa è stato osservato. Se il nostro obiettivo è classificare le risposte a determinati stimoli, l'esperimento può rispondere a quella domanda. Se vogliamo sostenere di aver riconosciuto un'emozione (indipendentemente dal modo in cui viene suscitata) servono invece verifiche diverse.
+
+Un secondo problema, altrettanto difficile da vedere, riguarda il fatto che i dati solitamente contengono molte più informazioni di quelle che interessano a chi li raccoglie.
+
+Un'immagine istologica, per esempio, rappresenta un campione di tessuto che può contenere informazioni importanti per riconoscere una malattia, ma porta con sé anche tracce del modo in cui il campione è stato preparato e digitalizzato. Differenze apparentemente trascurabili possono indicare da quale laboratorio proviene l'immagine e studi recenti hanno mostrato che gli algoritmi possono riconoscere il centro di provenienza sfruttando proprio queste caratteristiche[^3].
+
+Se nei dati utilizzati per sviluppare un modello alcuni laboratori sono associati più spesso a determinate diagnosi, il sistema potrebbe utilizzare indizi relativi al laboratorio anziché quelli relativi alla malattia. Potremmo quindi osservare prestazioni elevate e attribuirle alla capacità di riconoscere un fenomeno biologico, anche quando una parte del risultato dipende invece dal modo in cui abbiamo raccolto i dati.
+
+Un algoritmo non sa quali informazioni consideriamo pertinenti e quali vorremmo ignorasse, cerca, più semplicemente, regolarità utili a risolvere il compito che gli abbiamo assegnato. Sta a noi capire se quelle regolarità hanno il significato che attribuiamo loro.
+
+Per questo, quando leggo che un modello funziona in modo eccellente, mi chiedo sempre che cosa abbia avuto la possibilità di imparare.
+
+Ha imparato qualcosa che riguarda il paziente, oppure riconosce caratteristiche dello strumento? Ha individuato una proprietà stabile e riproducibile del fenomeno, oppure una particolarità del gruppo di persone scelto per l'esperimento? Funzionerebbe con altri stimoli, altri ospedali, altri strumenti di misura, altri indicatori?
+
+Queste domande dovrebbero guidare il modo in cui l'esperimento viene progettato. Se voglio valutare se un sistema funziona su persone nuove, devo provarlo su persone che non ha incontrato durante l'addestramento. Se mi interessa sapere come si comporterà con stimoli nuovi, devo tenere fuori dall'addestramento anche alcuni stimoli e se immagino un'applicazione in ospedali diversi la valutazione dovrebbe riflettere quella diversità.
+
+Ogni scelta risponde a una domanda differente. Non esiste un unico test capace di dimostrare che un modello «funziona» in senso assoluto.
+
+Questo aspetto mi colpisce perché, nel racconto pubblico della ricerca, la complessità del percorso che ha portato ad un risultato tende a scomparire. Spesso resta solo il titolo che annuncia un sistema capace di leggere le emozioni o diagnosticare una malattia. Capisco che un risultato semplice si racconta meglio rispetto ad una lunga discussione sulle condizioni con cui è stato ottenuto, ma la semplificazione diventa fuorviante quando trasforma una capacità circoscritta in un'affermazione generale.
+
+Spesso siamo tentati di partire dai dati che abbiamo già a disposizione. Un grande archivio pubblico consente di confrontare metodi e ripetere esperimenti con rapidità, e rappresenta quindi una risorsa molto preziosa. Il fatto che un certo insieme di dati sia disponibile non significa però che rappresenti il problema più importante da risolvere. Talvolta finiamo per costruire la domanda intorno ai dati disponibili, anziché raccogliere quelli necessari per affrontare la domanda che ci interessa veramente[^4].
+
+[^2]: FACED è uno dei dataset più usati per riconoscere le emozioni dall'EEG. Vedi M. Gerster et al., «Stimulus identity rather than emotion drives EEG classification on the FACED dataset», preprint bioRxiv, 2026, <https://doi.org/10.64898/2026.06.12.731889>.
+
+[^3]: F. M. Howard et al., «The impact of site-specific digital histology signatures on deep learning model accuracy and bias», *Nature Communications*, 12, 2021, art. 4423, <https://doi.org/10.1038/s41467-021-24698-1>.
+
+[^4]: Sul modo in cui la disponibilità dei dati orienta le domande di ricerca: G. Varoquaux, V. Cheplygina, «Machine learning for medical imaging: methodological failures and recommendations for the future», *npj Digital Medicine*, 5, 2022, art. 48, <https://doi.org/10.1038/s41746-022-00592-y>. Quando un benchmark diventa l'obiettivo da superare si ripresenta la cosiddetta legge di Goodhart: una misura che diventa un obiettivo smette di essere una buona misura.

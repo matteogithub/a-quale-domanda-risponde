@@ -1,0 +1,39 @@
+# Il medico contro la macchina: ma a quale gioco?
+
+Nel 2016, durante una conferenza a Toronto, Geoffrey Hinton, uno dei padri del deep learning, disse: «Si dovrebbe smettere di formare radiologi già adesso. È completamente ovvio che entro cinque anni il deep learning farà meglio dei radiologi»[^8]. Dieci anni dopo, su molti compiti specifici gli algoritmi hanno effettivamente raggiunto prestazioni notevoli, ma i radiologi non sono stati sostituiti. Saper svolgere un compito non equivale a saper svolgere una professione.
+
+Quando leggiamo che un'IA ha superato i medici nel riconoscere una malattia, la conclusione sembra quasi inevitabile: la macchina è diventata più brava del medico. La notizia si presta a un titolo sensazionalistico, a una percentuale da ricordare, magari anche ad una previsione sul futuro della professione. Prima di trarre quella conclusione, però, conviene chiedersi in quale prova siano stati messi a confronto il medico e la macchina.
+
+Nel 2026, su Nature Cancer, Jin e colleghi hanno presentato Hetairos, un sistema di IA capace di prevedere, a partire da immagini istologiche, 102 sottotipi di tumori del sistema nervoso centrale definiti mediante caratteristiche molecolari[^9]. Detto in modo meno tecnico, il sistema osserva l'immagine digitale di una sottile sezione di tessuto e prova ad assegnarla ad una delle 102 classi.
+
+È un obiettivo ambizioso. Ricavare direttamente dalle immagini indicazioni su caratteristiche che normalmente richiedono analisi più complesse potrebbe essere estremamente utile.
+
+Nello studio gli autori hanno anche confrontato il modello con cinque neuropatologi, medici specializzati nello studio delle malattie del sistema nervoso. A ciascuno veniva mostrato un vetrino e chiesto di scegliere fino a tre possibili diagnosi dall'elenco dei 102 sottotipi. Non erano fornite informazioni aggiuntive sul paziente (niente età, niente sintomi, nessun altro elemento della sua storia clinica).
+
+Il risultato del confronto era netto e per certi aspetti impietoso. Per la prima scelta diagnostica, l'accuratezza riportata era pari a 0,68 per Hetairos e a 0,30 per i medici. In quel test quindi il sistema individuava la risposta esatta molto più spesso degli specialisti.
+
+A prima vista il confronto sembra impeccabile, stesso vetrino in ingresso, stessa lista di possibili risposte, nessun vantaggio informativo per uno dei due contendenti. È esattamente quella simmetria che cerchiamo spesso negli esperimenti, in quanto permetterebbe di isolare una capacità e di misurarla in condizioni controllate.
+
+Il problema è che questa simmetria non garantisce che il confronto riproduca l'attività clinica. Il medico, nella pratica, non si limita a osservare un'immagine e a scegliere una voce da un menu, interpreta il tessuto alla luce anche di altre informazioni, considera ipotesi alternative, valuta se sono necessari esami aggiuntivi e collabora con altri specialisti.
+
+In sostanza, per rendere il confronto controllabile, è stato chiesto al medico di risolvere il problema nella forma scelta per il modello. È un test legittimo, ma occorre essere consapevoli che risponde a una domanda circoscritta: chi classifica meglio quelle immagini, in quelle condizioni?
+
+La domanda che interessa a chi deve prendersi cura di un paziente è diversa. Che cosa cambia quando questo strumento viene inserito nel percorso diagnostico? Aiuta lo specialista a formulare ipotesi migliori? Permette di decidere più rapidamente quali analisi effettuare? Riduce gli errori? Migliora, alla fine, le decisioni che riguardano il paziente?
+
+Per rispondere occorrerebbe confrontare, in condizioni realistiche, il lavoro di medici che dispongono dell'assistenza dell'IA con quello di medici che operano senza, mantenendo per entrambi tutte le informazioni cliniche normalmente disponibili. E, quando possibile, bisognerebbe osservare non solo quante diagnosi risultano corrette, ma anche e soprattutto le conseguenze delle decisioni prese.
+
+Lo studio su Hetairos non si esaurisce nel confronto con gli specialisti, comprende anche una validazione prospettica e altri elementi metodologici che ne rafforzano il valore scientifico[^10]. In quella valutazione, tuttavia, le previsioni del modello non erano messe a disposizione dei neuropatologi e non influenzavano le decisioni cliniche, si verificava la prestazione del sistema e non il beneficio di usarlo nella cura. In tutto questo, la mia maggiore perplessità riguarda il significato che finiamo per attribuire alla competizione tra uomo e macchina.
+
+Mi colpisce quanto spesso, nella comunicazione di questi risultati, una differenza tra due percentuali venga trasformata in un giudizio complessivo.
+
+Da ricercatore so quanto sia comodo lavorare su problemi ben definiti, con dati disponibili e una risposta corretta contro cui confrontare il risultato. È così che si sviluppano e si migliorano molti metodi, ma il mondo reale raramente ci offre un elenco di 102 opzioni e tutte le informazioni disponibili in un unico file. A volte la difficoltà principale è proprio capire quali altre preziose informazioni cercare.
+
+Questo è anche il motivo per cui la valutazione di un sistema non può essere pensata soltanto a partire da ciò che il sistema sa fare. Dovrebbe, al contrario, partire dal problema che vogliamo risolvere. Se un algoritmo è stato costruito per riconoscere immagini, è naturale misurarne la capacità di riconoscere immagini, se vogliamo sostenere che migliora la medicina, però, dobbiamo misurare il miglioramento della pratica medica.
+
+Un'accuratezza più alta può giustificare nuove ricerche e sperimentazioni, ma il confronto tra un algoritmo e un medico non ci dice ancora come collaboreranno, quali errori commetteranno insieme o chi trarrà beneficio da quella collaborazione.
+
+[^8]: «Geoff Hinton: On Radiology», video del Creative Destruction Lab, Toronto, 2016, <https://www.youtube.com/watch?v=2HMPRXstSvQ>.
+
+[^9]: D. Jin et al., «Hetairos is a histology-based artificial intelligence model for predicting central nervous system tumor methylation subtypes», *Nature Cancer*, 7, 6, 2026, pp. 884--898, <https://doi.org/10.1038/s43018-026-01186-3>.
+
+[^10]: Lo studio riporta circa 12 minuti per generare una predizione da un vetrino già digitalizzato; la diagnosi integrata richiedeva mediamente 12 giorni dal ricevimento del campione. I due tempi descrivono fasi diverse del percorso diagnostico e non sono direttamente intercambiabili.

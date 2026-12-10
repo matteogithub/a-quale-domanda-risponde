@@ -1,0 +1,43 @@
+# La mappa non è il territorio
+
+La mappa di una metropolitana è uno strumento straordinario, ci consente di orientarci facilmente in una città che non conosciamo. Le distanze tra le stazioni non sono necessariamente rappresentate in scala, le curve vengono semplificate e interi quartieri scompaiono. È una mappa infatti costruita per rispondere a una domanda precisa: come mi sposto da un punto all'altro?
+
+Nessuno si sorprenderebbe scoprendo che una strada, nella realtà, non segue esattamente la linea disegnata sulla mappa. Sappiamo distinguere la città dalla sua rappresentazione. Nella ricerca scientifica la stessa distinzione diventa talvolta meno evidente, soprattutto quando la mappa è fatta di numeri ed equazioni.
+
+Nel mio lavoro mi occupo anche di analizzare l'attività cerebrale. Attraverso strumenti come l'elettroencefalografia o la magnetoencefalografia possiamo registrare segnali legati all'attività elettrica prodotta da grandi popolazioni di neuroni. Sono misure preziose, ma indirette e imperfette. Per arrivare a interpretarle siamo obbligati a compiere molte scelte, dalle procedure di acquisizione ai metodi di analisi.
+
+Oggi, uno degli approcci più diffusi consiste nel rappresentare il cervello come una rete. Una rete, in matematica, è fatta di nodi e collegamenti e in questo tipo di applicazioni, i nodi possono rappresentare aree cerebrali e i collegamenti possono descrivere relazioni stimate tra i segnali registrati in quelle aree.
+
+A partire da questa rappresentazione possiamo calcolare molte proprietà della rete. Possiamo per esempio individuare nodi particolarmente connessi, cercare gruppi di aree che sembrano comportarsi in modo simile, misurare quanto siano brevi i percorsi tra una parte della rete e un'altra. Sono strumenti eleganti, ma non possiamo scordarci che il risultato derivante da questi calcoli riguarda, prima di tutto, la rete che abbiamo costruito.
+
+Nel cervello esistono collegamenti anatomici reali. Ma quando parliamo di connettività funzionale, i collegamenti di una rete rappresentano dipendenze statistiche tra segnali. Due aree possono mostrare attività simili senza che questo basti a dimostrare l'esistenza di un collegamento diretto tra loro, e tanto meno che una stia influenzando l'attività dell'altra[^11].
+
+Immaginiamo due persone, in stanze diverse, che battono le mani seguendo la stessa musica. Se osservassimo solo il ritmo dei battiti, vedremmo una forte somiglianza e potremmo provare a descriverla con un numero. Questa relazione numerica non dimostrerebbe che le due persone si stanno coordinando a vicenda, più semplicemente entrambe stanno seguendo una sorgente comune.
+
+Nei segnali cerebrali la situazione è naturalmente molto più complessa, ma il principio è uguale. Una relazione osservata può avere diverse spiegazioni, può riflettere un'interazione di interesse biologico, oppure essere influenzata da sorgenti comuni, dal modo in cui i segnali sono mescolati durante la misura, dal rumore o da altri aspetti dipendenti dall'esperimento.
+
+La rete non è già pronta nei dati in attesa di essere scoperta. Per costruirla dobbiamo decidere quali aree considerare, quale metodo usare per stimare le relazioni e, in alcuni casi, quali collegamenti conservare o eliminare perché ritenuti irrilevanti. Modificare una di queste scelte può alterare l'aspetto della rete e le proprietà che calcoliamo e deriviamo[^12].
+
+I modelli sono sempre delle semplificazioni, e proprio per questo possono aiutarci a ragionare. Quello che dovrebbe interessarci è capire con quale evidenza possiamo attribuire al cervello una proprietà che abbiamo osservato nel suo modello.
+
+In un post scritto insieme a Daniele Marinazzo, «Studiamo il cervello o i nostri metodi?», da cui ho preso spunto per questo capitolo, ci riferiamo a questo rischio con «fallacia del modellatore», scambiare le caratteristiche di una rappresentazione per le proprietà del sistema che essa rappresenta[^13].
+
+Se una rete ricostruita dai dati possiede una certa organizzazione, abbiamo innanzitutto mostrato che quella organizzazione emerge dalla combinazione di misure e scelte analitiche utilizzate. Per sostenere che corrisponda a un principio del funzionamento cerebrale servono ulteriori verifiche e, quando possibile, evidenze indipendenti.
+
+Questo principio non vale solo per le reti. Si parla, per esempio, di «cervello critico», che funzionerebbe in prossimità di una transizione di fase come certi sistemi fisici, o di «cervello bayesiano», che aggiornerebbe le proprie ipotesi secondo le regole della statistica. Criticità e inferenza bayesiana sono concetti formulati attraverso modelli matematici che possono aiutarci a comprendere il cervello, ma attribuirgli quelle proprietà richiede evidenze specifiche, oltre alla capacità del modello di descrivere i dati.
+
+I nostri strumenti influenzano anche le domande che ci poniamo. Lo psicologo Gerd Gigerenzer ha chiamato questo meccanismo euristica «dagli strumenti alle teorie». Se disponiamo di metodi molto raffinati per identificare reti, finiamo naturalmente per chiederci quali reti esistano. Se abbiamo strumenti capaci di misurare una determinata proprietà, siamo tentati di attribuirle un ruolo centrale nella spiegazione del fenomeno[^14].
+
+Come ha mostrato lo storico della scienza Matthew Cobb, nel corso della storia abbiamo spesso cercato di comprendere il cervello attraverso le tecnologie che conoscevamo meglio. Le metafore meccaniche hanno lasciato spazio a quelle elettriche e informatiche. Il paragone con un computer ha permesso di formulare domande interessanti, ma rischia di diventare una trappola quando smettiamo di considerarlo un paragone e iniziamo a prenderlo alla lettera[^15].
+
+Da ricercatore, la questione mi riguarda direttamente. È piacevole ottenere un risultato evidente, una figura convincente, una struttura che emerge chiaramente dai dati, molto meno piacevole è chiedersi se quella struttura sopravviverebbe cambiando una scelta metodologica, utilizzando un altro strumento o mettendo alla prova un'interpretazione alternativa.
+
+[^11]: A. T. Reid et al., «Advancing functional connectivity research from association to causation», *Nature Neuroscience*, 22, 11, 2019, pp. 1751--1760, <https://doi.org/10.1038/s41593-019-0510-4>.
+
+[^12]: Su questi passaggi e sulle loro conseguenze: D. Papo, M. Zanin, J. M. Buldú, «Reconstructing functional brain networks: have we got the basics right?», *Frontiers in Human Neuroscience*, 8, 2014, art. 107, <https://doi.org/10.3389/fnhum.2014.00107>; D. Papo et al., «Beware of the Small-World Neuroscientist!», *Frontiers in Human Neuroscience*, 10, 2016, art. 96, <https://doi.org/10.3389/fnhum.2016.00096>. M. Rubinov, «Constraints and spandrels of interareal connectomes», *Nature Communications*, 7, 2016, art. 13812, <https://doi.org/10.1038/ncomms13812>; vedi anche Id., «Circular and unified analysis in network neuroscience», *eLife*, 12, 2023, e79559, <https://doi.org/10.7554/eLife.79559>.
+
+[^13]: M. Fraschini, D. Marinazzo, «Studiamo il cervello o i nostri metodi?», Substack, 8 ottobre 2026, <https://matteofraschini.substack.com/p/studiamo-il-cervello-o-i-nostri-metodi>. Sulla domanda se il cervello funzioni davvero come una rete, o se la rete sia soltanto una descrizione comoda, vedi D. Papo, J. M. Buldú, «Does the brain behave like a (complex) network? I. Dynamics», *Physics of Life Reviews*, 48, 2024, pp. 47--98, <https://doi.org/10.1016/j.plrev.2023.12.006>.
+
+[^14]: G. Gigerenzer, «From tools to theories: A heuristic of discovery in cognitive psychology», *Psychological Review*, 98, 2, 1991, pp. 254--267, <https://doi.org/10.1037/0033-295X.98.2.254>.
+
+[^15]: La storia di queste metafore è ricostruita in M. Cobb, *The Idea of the Brain: The Past and Future of Neuroscience*, Basic Books, New York 2020. Una critica radicale della metafora del computer, molto discussa e a sua volta contestata, è R. Epstein, «The empty brain», *Aeon*, 18 maggio 2016, <https://aeon.co/essays/your-brain-does-not-process-information-and-it-is-not-a-computer>.

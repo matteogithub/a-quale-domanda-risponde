@@ -1,0 +1,33 @@
+# Chi legge ancora ciò che pubblichiamo?
+
+Qualche tempo fa, davanti al distributore di caffè, è venuta fuori una domanda: chi legge davvero gli articoli scientifici oggi, dall'inizio alla fine, cercando magari di capire come sono stati ottenuti i risultati e quanto siano robuste le conclusioni?
+
+La domanda aveva un tono quasi scherzoso, ma mi è rimasta in testa. Per chi lavora nella ricerca, leggere gli articoli degli altri dovrebbe essere un'attività fondamentale, quanto produrre i propri. Nonostante questo, conosco bene la sensazione di trovare dieci lavori interessanti e sapere già che non si avrà il tempo di leggerli tutti.
+
+Anche in settori molto circoscritti escono continuamente nuovi studi, revisioni e preprint (manoscritti resi pubblici prima della revisione scientifica). Alcuni sono ovviamente eccellenti e contribuiscono a far avanzare davvero la conoscenza, altri aggiungono poco, ripetono ciò che già sappiamo o isolano in una nuova pubblicazione un piccolo frammento di un lavoro più ampio. Purtroppo, distinguere gli uni dagli altri richiede proprio quel tempo che scarseggia.
+
+Alcuni numeri possono aiutare a comprendere le dimensioni di questo fenomeno. Secondo una nota pubblicata da arXiv, uno dei principali archivi di preprint, nel settembre del 2016 erano stati da loro ricevuti 9.869 contributi. Nello stesso mese del 2026, 40.363[^21]. Il numero degli invii è più che quadruplicato, e non è assolutamente detto che la conoscenza sia cresciuta proporzionalmente. Il tempo e l'attenzione dei lettori non si possono moltiplicare allo stesso modo.
+
+Questa crescita non è generata esclusivamente dall'IA. Pubblicare molti articoli è da tempo un incentivo non secondario nella carriera accademica. Il numero di lavori, le loro citazioni, gli indicatori bibliometrici finiscono spesso per diventare scorciatoie con cui valutiamo ricercatori e gruppi di ricerca.
+
+Ora, però, abbiamo strumenti che rendono più facile anche scrivere. Alla rivista Organization Science, per esempio, gli invii di articoli sono cresciuti del 42% dal rilascio di ChatGPT[^22]. Un sistema di IA può aiutarci a cercare la letteratura, a riorganizzare una bozza, migliorare la lingua, sintetizzare risultati e preparare parte del lavoro editoriale. Usare questi strumenti per alleggerire compiti ripetitivi è ragionevole, il problema inizia quando la facilità di produrre testo si confonde con la produzione di nuova conoscenza.
+
+Un articolo dovrebbe essere un oggetto che altri possono ricostruire e mettere alla prova. Nelle pagine precedenti abbiamo visto quanto sia delicato il passaggio tra ciò che osserviamo e ciò che concludiamo. Descrivere questo passaggio in modo convincente non basta a giustificarlo.
+
+Mi preoccupa anche ciò che avviene al contrario, quando gli articoli devono essere letti. Per orientarsi in una letteratura sempre più vasta, è comprensibile chiedere a un assistente automatico di selezionare i lavori rilevanti o riassumerne il contenuto. Lo faccio anch'io, come molti colleghi, e ne vedo l'utilità pratica, ma un riassunto è già di per sé una scelta, in quanto in quel momento viene deciso che cosa tenere e che cosa trascurare. Delegare questa attività comporta assumersi un rischio.
+
+Immaginiamo un lavoro che trovi un risultato promettente, ma soltanto in un campione piccolo, con un metodo particolare e con alcune possibili spiegazioni alternative. Nell'articolo completo questi aspetti possono occupare pagine intere, nell'abstract si riducono a poche frasi e in un ulteriore riassunto automatico rischiano di scomparire del tutto.
+
+Non è inevitabile che accada. Una sintesi fatta bene può conservare proprio le informazioni più importanti, e uno strumento automatico può persino aiutarci a individuare limiti che avevamo trascurato. Ma se leggiamo soltanto la versione abbreviata, come facciamo a sapere quali sfumature sono state trascurate? Per verificarlo dovremmo comunque tornare al testo integrale.
+
+L'IA può quindi essere usata per scrivere un articolo, per assistere chi lo revisiona e anche per riassumerlo a chi dovrebbe leggerlo. Non so quanto questo cortocircuito sia già diffuso, né se porti a risultati peggiori, mi chiedo però se, in questo modo, non rischiamo di confrontarci sempre meno direttamente con le incertezze di un lavoro scientifico.
+
+A volte la parte più interessante di un articolo non è il risultato principale ma potrebbe essere una scelta nascosta nei metodi, una figura che non torna o un limite ammesso dagli autori stessi. Sono spesso quei dettagli che possono cambiare la nostra interpretazione e far nascere una domanda nuova.
+
+Forse questa rivoluzione ci costringerà anche a ripensare il modo in cui comunichiamo la ricerca. Se vogliamo che uno studio possa essere letto e valutato da sistemi automatici, magari dovremmo rendere sempre più esplicite le ipotesi, le procedure, i dati disponibili e le condizioni entro le quali valgono le conclusioni.
+
+Non so quale forma avrà l'articolo scientifico tra qualche anno, potrebbe restare il documento che conosciamo, accompagnato da dati e strumenti più accessibili, oppure cambiare molto. So solo che non mi convince l'idea di misurare il progresso della scienza dalla quantità di pagine che riusciamo a produrre o dal clamore di titoli che finiscono per nascondere i limiti di uno studio.
+
+[^21]: K. Boboris, «Fair Moderation, Equitable Access, and AI: arXiv's Updated Rate Limit Policy», arXiv blog, 1 ottobre 2026, <https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/>. Nella stessa nota arXiv segnala un aumento di articoli brevi e di portata ristretta, di lavori frammentati in più pubblicazioni («salami papers») e di testi scritti con l'IA. Dal 1° ottobre 2026 ogni autore può inviare al massimo due contributi al mese.
+
+[^22]: C. Gartenberg et al., «More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review», *Organization Science*, 37, 3, 2026, pp. 795--812, <https://doi.org/10.1287/orsc.2026.ed.v37.n3>.

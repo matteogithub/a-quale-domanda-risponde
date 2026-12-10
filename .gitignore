@@ -1,0 +1,8 @@
+/.quarto/
+/_book/
+*_files/
+*.aux
+*.log
+.DS_Store
+
+**/*.quarto_ipynb

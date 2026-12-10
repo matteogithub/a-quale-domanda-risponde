@@ -1,0 +1,68 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: it
+language:
+  title-block-author-single: "Autore"
+
+book:
+  title: "A quale domanda risponde"
+  subtitle: "Riflessioni su scienza, intelligenza artificiale e pensiero critico"
+  author: "Matteo Fraschini"
+  date: "2026-11-01"
+  date-format: "MMMM YYYY"
+  cover-image: images/cover.png
+  cover-image-alt: "Copertina del libro «A quale domanda risponde» di Matteo Fraschini"
+  output-file: "A_quale_domanda_risponde"
+  downloads: [pdf]
+  site-url: https://matteofraschini.github.io/a-quale-domanda-risponde/
+  repo-url: https://github.com/matteofraschini/a-quale-domanda-risponde
+  page-footer:
+    center: "© 2026 Matteo Fraschini · Pubblicazione indipendente, distribuita gratuitamente · Tutti i diritti riservati"
+  chapters:
+    - index.qmd
+    - nota-ia.qmd
+    - prologo.qmd
+    - capitolo-1.qmd
+    - capitolo-2.qmd
+    - capitolo-3.qmd
+    - capitolo-4.qmd
+    - capitolo-5.qmd
+    - capitolo-6.qmd
+    - capitolo-7.qmd
+    - capitolo-8.qmd
+    - epilogo.qmd
+    - autore.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, style/book.scss]
+    toc: true
+    toc-title: "In questo capitolo"
+    reference-location: margin
+    smooth-scroll: true
+  pdf:
+    documentclass: scrbook
+    classoption: [oneside, openany, chapterprefix=true, headings=small]
+    papersize: a5
+    geometry:
+      - top=2cm
+      - bottom=2.2cm
+      - inner=1.9cm
+      - outer=1.9cm
+    pdf-engine: lualatex
+    latex-tinytex: false
+    latex-auto-install: false
+    mainfont: "EB Garamond"
+    fontsize: 11pt
+    linestretch: 1.15
+    toc: true
+    toc-title: "Indice"
+    number-sections: true
+    colorlinks: true
+    linkcolor: black
+    urlcolor: darkgray
+    include-in-header: style/pdf-header.tex
+    include-before-body: style/pdf-colophon.tex

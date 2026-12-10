@@ -1,0 +1,45 @@
+% Copertina (fronte e retro), formato A5.
+% Compilare con:  lualatex cover.tex   -> cover.pdf (pagina 1 = fronte, pagina 2 = retro)
+\documentclass[11pt]{article}
+\usepackage[a5paper,top=2.2cm,bottom=2.2cm,left=1.9cm,right=1.9cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage[italian]{babel}
+\setmainfont{EB Garamond}
+\newfontfamily\coversans{Source Sans 3}
+\definecolor{grigio}{HTML}{6B6B6B}
+\definecolor{grigiochiaro}{HTML}{8A8A8A}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+% ---------- Fronte ----------
+\vspace*{4.2cm}
+{\coversans\small\color{grigio}\addfontfeature{LetterSpace=8}UN BREVE SAGGIO\par}
+\vspace{0.55cm}
+{\fontsize{30}{34}\selectfont A quale domanda risponde\par}
+\vspace{0.45cm}
+{\large\itshape Riflessioni su scienza, intelligenza artificiale\\ e pensiero critico\par}
+\vspace{0.9cm}
+{\coversans\large Matteo Fraschini\par}
+\vfill
+{\coversans\footnotesize\color{grigiochiaro}Pubblicazione indipendente \textperiodcentered{} novembre 2026\par}
+
+\newpage
+
+% ---------- Retro ----------
+\vspace*{2.2cm}
+{\large\bfseries\raggedright Un risultato scientifico, una previsione di un algoritmo, una risposta convincente, che cosa ci permettono davvero di concludere?\par}
+\vspace{0.7cm}
+A partire dall'esperienza nella ricerca e nell'insegnamento, propongo una riflessione sul rapporto tra dati e interpretazioni, sulle promesse dell'intelligenza artificiale e sulla responsabilità di chi produce e utilizza conoscenza.
+
+\medskip
+Un breve saggio per imparare a riconoscere le ipotesi, i limiti e le domande che stanno dietro alle risposte e per continuare a esercitare il pensiero critico, anche quando le risposte sembrano già disponibili.
+\vspace{1.4cm}
+
+{\small Matteo Fraschini è nato a Cagliari ed è Professore Associato di Sistemi di elaborazione delle informazioni. La sua ricerca riguarda l'analisi di segnali EEG, MEG e di immagini. Su Substack pubblica riflessioni su scienza, intelligenza artificiale e pensiero critico, da cui nasce questo libro.\par}
+\vspace{0.6cm}
+{\coversans\footnotesize\color{grigiochiaro}Distribuzione gratuita\par}
+
+\end{document}
