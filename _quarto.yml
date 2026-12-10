@@ -19,7 +19,7 @@ book:
   site-url: https://matteogithub.github.io/a-quale-domanda-risponde/
   repo-url: https://github.com/matteogithub/a-quale-domanda-risponde
   page-footer:
-    center: "© 2026 Matteo Fraschini · Pubblicazione indipendente, distribuita gratuitamente · Tutti i diritti riservati"
+    center: "© 2026 Matteo Fraschini · Pubblicazione indipendente, distribuita gratuitamente · Licenza [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it)"
   chapters:
     - index.qmd
     - nota-ia.qmd

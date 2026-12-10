@@ -8,7 +8,9 @@ Breve saggio distribuito gratuitamente, in versione HTML e PDF.
 - **Leggi online:** https://matteogithub.github.io/a-quale-domanda-risponde/
 - **Scarica il PDF:** https://matteogithub.github.io/a-quale-domanda-risponde/A_quale_domanda_risponde.pdf
 
-© 2026 Matteo Fraschini. Tutti i diritti riservati.
+© 2026 Matteo Fraschini. Quest'opera è distribuita con licenza
+[Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it).
+Il testo integrale della licenza è nel file [LICENSE](LICENSE).
 
 ---
 
